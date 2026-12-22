@@ -16,6 +16,9 @@
 
 ## 1. Arquitectura y Atmósfera: Gótico Onírico pero Realista
 
+![Ciudadela-catedral gótica de Namtar estilo Castlevania y Notre-Dame bajo Plasmatoris y Hevelis](../images/namtar_castillo_gotico_1797916686561.jpg)
+*Ciudadela-catedral de **Namtar** tras la tormenta: arbotantes dobles, agujas con pararrayos de cobre, rosetones ámbar, gárgolas de murciélago y galápago, y puentes-posadero sobre cascadas bajo **Plasmatoris** y **Hevelis**.*
+
 Las capitales y fortalezas de **Namtar** mezclan la verticalidad sagrada de **Notre-Dame**, la elegancia sombría de **Castlevania** y los palacios transilvanos de **Drácula**, asentados sobre precipicios verdes, cascadas y cordilleras brumosas:
 
 * **Estructura realista:** Arbotantes dobles y contrafuertes escalonados que desvían el viento huracanado y el peso de los tejados de pizarra; agujas finas rematadas con varillas de cobre (conectadas a cimientos de hierro como pararrayos gigantes inspirados en el *Sauce de Hierro*); canales y gárgolas funcionales esculpidas como **murciélagos, sierpes y galápagos** que vierten el agua de lluvia hacia cisternas subterráneas.
@@ -45,8 +48,8 @@ Cuando los cinco hermanos reales unificaron los **siete reinos**, absorbieron cl
 
 Los **Namtarianos** son el **humanoide más poderoso de Nergel en promedio**. Cultural y visualmente encarnan el arquetipo **vampírico y licántropo** (no demoníaco): aristócratas pálidos de piel gris ceniza (~1.90 m), colmillos afilados en el cambio, siluetas lupinas, quiropteras o felino-saurias estilizadas, e **impronta visible de su Don en la propia piel y tejidos** (venas brillantes de vapor ácido, pelaje endurecido como pizarra, aura tensa de estática o distorsión de aire alrededor de las garras).
 
-![Borrador v1 del guerrero Namtariano y sus formas](../images/namtar_aaa_namtariano_formas_1797900423030.jpg)
-*⚠️ **Nota sobre esta imagen (Borrador v1):** La silueta sirve como referencia provisional, pero en la versión final ilustrada que generaremos al liberarse la cuota, la Forma II y III serán **más licántropas y vampíricas** (menos demoníacas/gárgola), con vestiduras ligeras y flexibles y **sin que ninguna forma baje de 1.90 m**.*
+![Hoja conceptual v2 del guerrero Namtariano y sus tres formas bestiales](../images/namtar_formas_v2_1797916689708.jpg)
+*De izquierda a derecha: Forma humanoide base (≥ 1.90 m, abrigo gótico flexible y casco cerrado de murciélago) · Forma I Carrera/Huida (lobo huargo ≥ 1.90 m) · Forma II Combate licántropo (2.8 m, venas con vapor corrosivo) · Forma III Especialización alada vampírica (Casa Kormac).*
 
 ### Reglas Biológicas y Limitadores de la Transformación
 1. **Piso mínimo de escala (≥ 1.90 m):** Al cambiar de forma, un Namtariano **por lo general crece** (2.2 m a más de 3 m en combate); **ninguna transformación se encoge por debajo de su altura base de 1.90 m** —es el límite físico para contener su *Astra Primarium* sin colapsar.
@@ -88,8 +91,8 @@ Los **Namtarianos** son el **humanoide más poderoso de Nergel en promedio**. Cu
 ### 5.1. El Galerno *(Nomtilus fulminans)* — Don: Electricidad
 *Escala: 4–5 m · La especie más peligrosa de Namtar · **Peligro:** No enfrentar solo salvo **Rango 3 (*Meridies*) o superior**; **Rango 4 (*Occasus*)** recomendado ante una pareja monógama.*
 
-![Arte conceptual del Galerno recargando electricidad](../images/namtar_aaa_galerno_1797900428246.jpg)
-*⚠️ **Nota para regeneración de arte:** Sus **garras son de cristal de electricidad pura** translúcida/ionizada (no garras animales grises).*
+![Arte conceptual v2 del Galerno con garras de cristal eléctrico](../images/namtar_galerno_cristal_1797916679440.jpg)
+*El **Galerno** recargándose en un risco junto a un Sauce de Hierro: **garras translúcidas de cristal eléctrico puro** y placas dorsales de cuarzo ahumado que absorben la energía de la tormenta.*
 
 * **Anatomía y Don:** Sus **garras están hechas de cristal eléctrico** capaces de desgarrar acero e inducir descargas fatales; su **pelaje negro mate aceitoso** lo aísla de la lluvia y de su propio rayo. Controlan **kilómetros de territorio** y las leyendas namtarianas discuten si siguen a las tormentas o si **las tormentas siguen a los Galernos adonde vayan**.
 * **Placas absorbedoras de energía:** Sus cristales dorsales no solo «repelen rayos»: **absorben energía en general**, con máxima afinidad por la **electricidad**. Por eso, las escamas y placas de *Galerno* se remachan en **escudos de élite usados contra enemigos energéticos como *Exitium Phylax* (trueno) y *Solaris* (luz y fuego)**.
@@ -101,8 +104,8 @@ Los **Namtarianos** son el **humanoide más poderoso de Nergel en promedio**. Cu
 ### 5.2. El Sabueso de Pizarra *(Nomtilus schistos)* — Don variable: Dureza o Fuego
 *Escala: 2–2.5 m · Jaurías de 4 a 8 individuos.*
 
-![Borrador v1 de los Sabuesos de Pizarra](../images/namtar_aaa_sabuesos_pizarra_1797900450243.jpg)
-*⚠️ **Corrección canónica (se actualizará en el próximo arte):** La variante de **Fuego tiene pelaje ardiente vivo** —no pesadas capas de coraza—, y la variante de **Dureza no lleva placas de piedra fijas todo el tiempo: endurece su propio pelaje hasta convertirlo en una coraza**.*
+![Arte conceptual v2 de las dos variantes del Sabueso de Pizarra](../images/namtar_sabuesos_v2_1797916692798.jpg)
+*Las dos variantes de Don único en la frontera hacia Aurum Cruor: a la izquierda, el **Sabueso de Dureza** endureciendo su pelaje gris en una coraza que desvía flechas; a la derecha, el **Sabueso de Fuego** sin coraza pesada y cubierto de pelaje vivo en llamas.*
 
 * **Dimorfismo gestacional (1 Don por individuo):**
   * **Sabueso de Dureza** *(lomas húmedas · Clan Roka / Casa Vargaz):* Normalmente ágil y de pelo grueso gris pizarra; en combate o al emboscar **endurece su propio pelaje hasta transformarlo en una coraza rígida** que desvía flechas y tajos.
@@ -172,5 +175,5 @@ Los **Namtarianos** son el **humanoide más poderoso de Nergel en promedio**. Cu
 * **Estado del Tomo I (*Imperio de Namtar*):** **Aprobado y cerrado** como canon oficial para novela, juego de mesa y enciclopedia de **Nergel**.
 * **Libro Ilustrado en Canva (10 páginas editables):** `https://canva.link/pye4ihyux7uxhk2` (ID: `DAHebMr303s`)
 * **Repositorio y Libro Web Interactivo en GitHub:** `https://github.com/axsebastovar-blip/codice-nergel` · GitHub Pages: `https://axsebastovar-blip.github.io/codice-nergel/`
-* **Cola visual v2 (5 láminas):** Lista en `prompts/kling_namtar_pendientes.md` para reemplazar los borradores v1 (*Castillo Castlevania/Notre-Dame*, *Galerno con garras de cristal eléctrico*, *Sabuesos de fuego/dureza*, *Namtarianos licántropos/vampíricos ≥1.90 m* y *Jinete Vargaz en Sierpe de Cierzo*).
+* **Láminas v2 integradas:** Ya incorporadas las versiones definitivas del *Castillo Gótico (Castlevania/Notre-Dame)*, *Galerno con garras de cristal eléctrico*, *Sabuesos de Dureza y de Fuego* y *Namtarianos licántropos/vampíricos (≥1.90 m)*.
 * **Siguiente tomo en preparación:** **Tomo II — Aurum Cruor (Oeste Medio)**.

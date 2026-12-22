@@ -186,9 +186,12 @@
         <span class="text-[var(--foreground)] font-semibold">Aprobada</span>
       </div>
       <div class="text-xs leading-relaxed">Nergel · Archeronia · Queer · Lykopolis Gravita</div>
-      <div id="canvaLinkSlot" class="no-print pt-1">
+      <div id="canvaLinkSlot" class="no-print pt-1 space-y-1.5">
         <a href="https://canva.link/pye4ihyux7uxhk2" target="_blank" rel="noopener noreferrer" class="block w-full text-center px-3 py-2 text-xs font-medium rounded border border-[var(--accent)]/60 bg-[var(--accent)]/10 text-[var(--foreground)] hover:bg-[var(--accent)]/20">
           Abrir Edición Ilustrada en Canva ↗
+        </a>
+        <a href="https://axsebastovar-blip.github.io/codice-nergel/" target="_blank" rel="noopener noreferrer" class="block w-full text-center px-3 py-1.5 text-xs font-medium rounded border border-[var(--card-border)] bg-[var(--card)] text-[var(--foreground)] hover:border-[var(--accent)]">
+          Ver en GitHub Pages ↗
         </a>
       </div>
       <button type="button" onclick="window.print()" class="no-print w-full mt-1 px-3 py-2 text-xs font-medium rounded border border-[var(--card-border)] bg-[var(--card)] text-[var(--foreground)] hover:opacity-90">
@@ -282,6 +285,15 @@
         </span>
       </div>
 
+      <div class="rounded-lg overflow-hidden border border-[var(--card-border)] bg-[var(--card)]">
+        <div class="plate-frame cursor-zoom-in" onclick="openLightbox('images/namtar_castillo_gotico_1797916686561.jpg', 'Ciudadela-catedral gótica de Namtar (estilo Castlevania / Notre-Dame) con arbotantes dobles, rosetones ámbar y puentes-posadero bajo Plasmatoris y Hevelis')">
+          <img src="./images/namtar_castillo_gotico_1797916686561.jpg" alt="Ciudadela-catedral gótica de Namtar" class="w-full h-64 sm:h-80 lg:h-96 object-cover block" />
+        </div>
+        <div class="px-4 py-2.5 text-xs text-[var(--muted-foreground)] border-t border-[var(--card-border)]">
+          Lámina v2 definitiva: arquitectura gótica viva estilo <em>Castlevania / Notre-Dame</em> sobre desfiladeros verdes, cascadas y neblina bajo las lunas primas.
+        </div>
+      </div>
+
       <div class="grid grid-cols-1 lg:grid-cols-3 gap-5">
         <article class="p-5 rounded-lg border border-[var(--card-border)] bg-[var(--card)] space-y-2">
           <div class="text-xs uppercase tracking-widest text-[var(--accent)] font-semibold">Estructura Realista</div>
@@ -347,12 +359,12 @@
 
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
         <div class="lg:col-span-7 rounded-lg border border-[var(--card-border)] bg-[var(--card)] overflow-hidden">
-          <div class="plate-frame cursor-zoom-in" onclick="openLightbox('images/namtar_aaa_namtariano_formas_1797900423030.jpg', 'Borrador v1: Guerrero Namtariano y sus tres formas bestiales (próxima versión v2 más licántropa/vampírica y ≥1.90 m)')">
-            <img src="./images/namtar_aaa_namtariano_formas_1797900423030.jpg" alt="Borrador v1 de formas namtarianas" class="w-full h-64 sm:h-80 object-cover block" />
+          <div class="plate-frame cursor-zoom-in" onclick="openLightbox('images/namtar_formas_v2_1797916689708.jpg', 'Lámina v2: Guerrero Namtariano (≥1.90 m, ropa flexible y yelmo de murciélago) y sus tres formas bestiales licántropas y vampíricas')">
+            <img src="./images/namtar_formas_v2_1797916689708.jpg" alt="Formas licántropas y vampíricas de los Namtarianos (v2)" class="w-full h-64 sm:h-80 object-cover block" />
           </div>
           <div class="p-4 text-xs text-[var(--muted-foreground)] border-t border-[var(--card-border)] flex flex-wrap items-center justify-between gap-2">
-            <span><strong class="text-[var(--warning)]">Borrador visual v1:</strong> lámina v2 en cola reforzará silueta licántropa/vampírica, telas ligeras y piso mínimo ≥ 1.90 m.</span>
-            <button type="button" onclick="openLightbox('images/namtar_aaa_namtariano_formas_1797900423030.jpg', 'Borrador v1: Guerrero Namtariano y tres formas')" class="underline text-[var(--link)]">Ampliar</button>
+            <span><strong class="text-[var(--accent)]">Lámina oficial v2:</strong> silueta licántropa y vampírica (no demoníaca), ropa ligera adaptable, yelmo zoomorfo y escala ≥ 1.90 m.</span>
+            <button type="button" onclick="openLightbox('images/namtar_formas_v2_1797916689708.jpg', 'Guerrero Namtariano y sus tres formas bestiales (v2)')" class="underline text-[var(--link)]">Ampliar</button>
           </div>
         </div>
 
@@ -826,15 +838,15 @@
     const BEASTS = [
       {
         id: 'galerno', cat: 'nomtilus', name: 'El Galerno', latin: 'Nomtilus fulminans', don: 'Electricidad', scale: '4–5 m',
-        danger: 'Rango 3+ solo · Rango 4+ ante pareja', img: 'namtar_aaa_galerno_1797900428246.jpg',
-        draft: 'Borrador v1: sus garras reales son de cristal de electricidad pura.',
+        danger: 'Rango 3+ solo · Rango 4+ ante pareja', img: 'namtar_galerno_cristal_1797916679440.jpg',
+        draft: '',
         body: 'La especie más peligrosa de Namtar: controla kilómetros de territorio y la leyenda afirma que las tormentas siguen a los Galernos. Sus placas dorsales absorben energía (con máxima afinidad eléctrica), por lo que se forjan en escudos contra Exitium Phylax y Solaris.',
         diet: 'Uros de Fango, Sabuesos solitarios y cazadores descuidados.'
       },
       {
         id: 'sabueso', cat: 'nomtilus', name: 'Sabueso de Pizarra', latin: 'Nomtilus schistos', don: 'Dureza o Fuego', scale: '2–2.5 m',
-        danger: 'Media solo · Alta en jauría (4–8)', img: 'namtar_aaa_sabuesos_pizarra_1797900450243.jpg',
-        draft: 'Borrador v1: el de Fuego posee pelaje ardiente sin coraza; el de Dureza endurece su propio pelaje en coraza.',
+        danger: 'Media solo · Alta en jauría (4–8)', img: 'namtar_sabuesos_v2_1797916692798.jpg',
+        draft: '',
         body: 'Único Nomtilus namtariano de manada. Su único don se define en la gestación según la dieta y el calor solar: pelaje en llamas ligeras junto a Aurum Cruor (Clan Brasa), o pelaje capaz de petrificarse como coraza en lomas húmedas (Casa Vargaz / Clan Roka).',
         diet: 'Rumiantes pequeños, crías de Uro de Fango y carroña de tormenta.'
       },
