@@ -457,7 +457,7 @@
 
         <!-- Ríos de deshielo descendiendo desde Celestis -->
         <path d="M270 42 C275 110, 315 150, 300 264 M395 42 C390 105, 420 165, 398 264" fill="none" stroke="#5fa8d3" stroke-width="2.2" stroke-dasharray="4 3" opacity="0.8" pointer-events="none" />
-        <text x="454" y="140" text-anchor="middle" fill="#7cbce0" font-size="8.5" font-family="var(--font-ui)" pointer-events="none">Ruta a Kaelum ↗</text>
+        <text x="454" y="140" text-anchor="middle" fill="var(--ink-primary)" font-size="9" font-weight="600" font-family="var(--font-ui)" pointer-events="none">Ruta a Kaelum ↗</text>
       </svg>
     `
   };
